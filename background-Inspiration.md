@@ -2,4 +2,4 @@
 
 I decided to go with a space theme as I thought it would look nice
 
-I began looking up wallpapers of outer space as well as mountains with the sun behind them in order to see hoe the light interacts with the mountains
+I began looking up wallpapers of outer space as well as mountains with the sun behind them in order to see how the light interacts with the mountains
