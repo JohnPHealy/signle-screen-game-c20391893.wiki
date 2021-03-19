@@ -1,0 +1,1 @@
+Overall, I think the level turned out well. If I was able to, I would have the background scroll upwards slowly, similar to how it does in other platformers.
