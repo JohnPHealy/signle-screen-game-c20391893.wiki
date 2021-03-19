@@ -1,1 +1,3 @@
 ![](https://i.imgur.com/5DRUkvy.png)
+
+This is the design of my enemy AI. I just got the character sprite and just painted it red. What I did to make it move was two have two points, one on the left and one on the right and I got the AI to move between them. At first, the patrol points weren't working and  the AI would just ignore them depending on the circle collider and the playerCheck. Eventually, I changed the patrol points so if it hits the Left one, it goes right and if it hits the right one, it goes left. I also programmed the colliders so that if the player hits the playerCheck collider, the player destroys the AI and if the player hits the 2D collider, the AI destroys the player.
