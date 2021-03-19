@@ -10,4 +10,4 @@ This is the white masking of the level. I wanted to keep the layout similar to t
 
 
 ![](https://i.imgur.com/I8kcvr0.png)
-This is the final layout of the level
+This is the final layout of the level. 
